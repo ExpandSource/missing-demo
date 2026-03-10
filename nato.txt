@@ -4,3 +4,4 @@ delta
 echo
 foxtrot
 golf
+help
